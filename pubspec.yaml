@@ -1,0 +1,27 @@
+name: pcbeta_native
+description: A native Flutter reader for PCBETA / Yuanjing forum.
+publish_to: "none"
+version: 0.1.0+1
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cached_network_image: ^3.4.1
+  cupertino_icons: ^1.0.8
+  flutter_svg: ^2.2.3
+  flutter_widget_from_html_core: ^0.17.2
+  html: ^0.15.6
+  http: ^1.6.0
+  url_launcher: ^6.3.2
+  flutter_secure_storage: ^10.3.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
